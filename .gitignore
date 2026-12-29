@@ -1,0 +1,6 @@
+backend/.env
+backend/.secret_key
+backend/movie_demo.db
+__pycache__/
+node_modules/
+dist/
